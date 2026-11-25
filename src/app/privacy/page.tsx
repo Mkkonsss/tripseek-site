@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Privacy Policy</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: November 20, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: November 24, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -54,7 +54,7 @@ export default function PrivacyPolicy() {
               <li><strong>Travel Memory:</strong> preferences Tripseek learns from your choices (for example, places you save or skip). You can view, delete, or turn this off in the app.</li>
               <li><strong>Device and diagnostics:</strong> device type, operating system, an app-generated device identifier, crash reports, and performance data.</li>
               <li><strong>Usage data:</strong> features used and screens viewed, to keep the app working well.</li>
-              <li><strong>Subscription status:</strong> your Tripseek+ plan and renewal date. Apple handles payment; we never see your card details.</li>
+              <li><strong>Subscription status:</strong> your Tripseek Pro plan and renewal date. Apple handles payment; we never see your card details.</li>
               <li><strong>Notification token:</strong> if you allow notifications, a push token so Tripseek can message you about your trips (alerts, updates, and replies).</li>
             </ul>
             <h3 className="font-medium text-black mt-4 mb-2">Features that stay on your device</h3>

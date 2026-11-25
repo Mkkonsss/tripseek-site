@@ -15,7 +15,7 @@ export default function TermsOfService() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Terms of Service</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: November 18, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: November 24, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -94,16 +94,16 @@ export default function TermsOfService() {
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">8. Tripseek+ Subscriptions</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">8. Tripseek Pro Subscriptions</h2>
             <p className="mb-3">
-              Tripseek+ is an optional auto-renewing subscription, offered monthly or yearly through Apple&apos;s App Store. What it includes and its price in your currency are shown in the app before you subscribe.
+              Tripseek Pro is an optional auto-renewing subscription, offered monthly or yearly through Apple&apos;s App Store. What it includes and its price in your currency are shown in the app before you subscribe.
             </p>
             <ul className="list-disc pl-5 space-y-1">
               <li>Payment is charged to your Apple ID account when you confirm the purchase.</li>
               <li>Your subscription renews automatically at the end of each period, at the then-current price, unless you cancel at least 24 hours before the period ends. Your Apple ID account is charged for the renewal within 24 hours before the period ends.</li>
-              <li>You can manage or cancel your subscription anytime in your iPhone&apos;s Settings &rarr; [your name] &rarr; Subscriptions. If you cancel, you keep Tripseek+ until the end of the period you&apos;ve paid for.</li>
+              <li>You can manage or cancel your subscription anytime in your iPhone&apos;s Settings &rarr; [your name] &rarr; Subscriptions. If you cancel, you keep Tripseek Pro until the end of the period you&apos;ve paid for.</li>
               <li>Refunds are handled by Apple under Apple&apos;s policies; you can request one at reportaproblem.apple.com.</li>
-              <li>Tripseek+ usage limits (such as AI trip plans, AI messages, and imports per month) are shown in the app and reset each month.</li>
+              <li>Tripseek Pro usage limits (such as AI trip plans, AI messages, and imports per month) are shown in the app and reset each month.</li>
             </ul>
           </section>
 

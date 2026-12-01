@@ -1,10 +1,14 @@
 "use client";
 
 import Image from "next/image";
+import { useState } from "react";
 
 import { APP_STORE_URL } from "@/lib/launch";
 
 export default function JoinClient({ code }: { code: string }) {
+  const [copied, setCopied] = useState(false);
+  // The app's join screen has a Paste button, so the code travels on the clipboard
+  const copy = () => navigator.clipboard?.writeText(code).then(() => setCopied(true)).catch(() => {});
   return (
     <main className="min-h-screen bg-white flex flex-col items-center justify-center px-6 py-16">
       <div className="max-w-sm w-full flex flex-col items-center gap-6 text-center">
@@ -20,14 +24,19 @@ export default function JoinClient({ code }: { code: string }) {
           <p className="text-sm text-black/60">
             Download the app and enter the code below to join.
           </p>
-          <div className="mt-1 text-sm text-black/60 font-mono tracking-widest bg-black/5 rounded-lg px-3 py-3 font-semibold">
-            {code}
-          </div>
+          <button
+            type="button"
+            onClick={copy}
+            className="mt-1 text-sm text-black/60 font-mono tracking-widest bg-black/5 rounded-lg px-3 py-3 font-semibold hover:bg-black/10 transition-colors"
+          >
+            {code} &middot; {copied ? "Copied ✓" : "Tap to copy"}
+          </button>
         </div>
 
         {/* App Store CTA */}
         <a
           href={APP_STORE_URL}
+          onClick={copy}
           className="w-full bg-black text-white text-center py-4 rounded-full text-base font-semibold hover:bg-black/80 transition-colors flex items-center justify-center gap-2"
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
@@ -37,8 +46,8 @@ export default function JoinClient({ code }: { code: string }) {
         </a>
 
         <p className="text-xs text-black/40">
-          After installing, tap the link again or enter code{" "}
-          <span className="font-mono font-semibold">{code}</span> in the app.
+          Your code is copied when you tap Download. After installing and signing up, tap the
+          invite link again, or open Join a trip in the app and tap Paste.
         </p>
       </div>
     </main>

@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Privacy Policy</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: November 24, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: November 30, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -37,10 +37,12 @@ export default function PrivacyPolicy() {
               <li><strong>Things you import or share:</strong> links, text, and screenshots you add to boards or share to Tripseek from other apps (Share &rarr; Tripseek). For a shared link, our servers look up the page&apos;s public title and description so Tripseek knows what it&apos;s about.</li>
               <li><strong>Setup interview:</strong> your answers when you set up Tripseek (a trip you loved, what you love doing, anything to keep in mind, what&apos;s next), which you can change in the app.</li>
               <li><strong>Voice:</strong> if you talk to Tripseek (the mic, a call, or the setup interview), Apple&apos;s speech recognition turns what you say into text (Apple may do this on your device or on its servers, under Apple&apos;s privacy policy), and only that text is sent to us. To recognise names better, the names of your trips&apos; places and plans are given to Apple&apos;s recognizer as hints. Tripseek&apos;s spoken replies are made from its reply text by Google Cloud Text-to-Speech.</li>
-              <li><strong>Flights you book in Tripseek:</strong> each traveler&apos;s title, name, date of birth and gender as on their passport, plus a contact email and phone number. We send these to our booking partner Duffel and the airline only when you tap Book, to issue the ticket, and keep the booking details (reference, flights, times, rules) with your trip.</li>
+              <li><strong>Flights and hotels you book in Tripseek:</strong> for flights, each traveler&apos;s title, name, date of birth and gender as on their passport, their passport details if you add them, any frequent-flyer number, seats and bags, plus a contact email and phone number; for hotels, the guest&apos;s name and email. We send these to our booking partner Nuit&eacute;e (LiteAPI) and the airline or hotel only when you tap Book, and keep the booking details (reference, flights or stay, times, price, rules) with your trip. If you change a booking in Tripseek, the new booking is made the same way and the old one is cancelled.</li>
+              <li><strong>Travel documents:</strong> passports you save in Profile &rarr; Travel documents are kept <strong>only on your iPhone</strong>, in its encrypted Keychain, and are never stored on our servers. To fill forms and check entry rules, only your passport&apos;s issuing country and expiry date are sent with your messages to Tripseek. The passport number leaves your phone only inside a flight booking you make.</li>
+              <li><strong>Price watches:</strong> flight routes, hotels and dates you ask Tripseek to watch, and the prices it finds.</li>
               <li><strong>Shared costs:</strong> costs you log on a trip, who paid, and who they&apos;re split between (by the names you use).</li>
               <li><strong>What Tripseek remembers:</strong> lasting facts you tell Tripseek about yourself (for example your passport country or home airport) so it can help on future trips. You can ask Tripseek to forget them, or contact us to delete them.</li>
-              <li><strong>Emails you ask Tripseek to send:</strong> the recipient, subject, and message of emails you approve (see Section 5), and replies to them that reach our address.</li>
+              <li><strong>Emails Tripseek sends for you:</strong> the recipient, subject, and message of emails you approve (see Section 5), including compensation claims to airlines and change requests to our booking partner&apos;s flight team, and the replies to them that reach our address (kept in full so you can read them in the app).</li>
               <li><strong>Forwarded booking emails:</strong> confirmation emails you forward to our booking address. We keep the booking details we extract, plus the email&apos;s subject and sender &mdash; not the full email.</li>
               <li><strong>Username:</strong> Tripseek gives you a username based on your name (you can change it in your profile) so friends can find you and add you to trips and group chats.</li>
               <li><strong>Group chats:</strong> messages you send in group chats, who is in each chat, votes in polls, and when you last read a chat. Tripseek AI reads a group chat&apos;s recent messages when someone in it asks Tripseek something.</li>
@@ -72,6 +74,9 @@ export default function PrivacyPolicy() {
               <li>Provide, operate, and maintain the Tripseek app</li>
               <li>Generate and personalize trip plans and recommendations</li>
               <li>Answer your messages with Tripseek AI</li>
+              <li>Book, change and cancel flights and hotels you ask for, and tell you when an airline changes your flight</li>
+              <li>Email businesses, airlines and our booking partner on your behalf when you approve it, and follow up on replies and claims</li>
+              <li>Watch prices and tell you when something you watch or booked gets cheaper</li>
               <li>Find places from the links and screenshots you import, and pull booking details from emails you forward</li>
               <li>Sync your trips across your devices and share trips you choose to share</li>
               <li>Send trip reminders and alerts you&apos;ve allowed</li>
@@ -84,7 +89,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-lg font-semibold text-black mb-3">4. Tripseek AI (Anthropic)</h2>
             <p className="mb-3">
-              Tripseek AI is powered by our AI provider, Anthropic (Claude). It only runs after you turn it on in the app, which asks for your permission the first time you use an AI feature. When it&apos;s on, the content you give an AI feature &mdash; your messages, setup interview answers, links (with the page title and description we look up), screenshots and photos you share, forwarded booking emails, and replies to emails Tripseek sent for you &mdash; is sent to Anthropic together with relevant trip details, your travel preferences (including dietary and accessibility needs), and, for nearby suggestions, your location.
+              Tripseek AI is powered by our AI provider, Anthropic (Claude). It only runs after you turn it on in the app, which asks for your permission the first time you use an AI feature. When it&apos;s on, the content you give an AI feature &mdash; your messages, setup interview answers, links (with the page title and description we look up), screenshots and photos you share, forwarded booking emails, and replies to emails Tripseek sent for you &mdash; is sent to Anthropic together with relevant trip details, your travel preferences (including dietary and accessibility needs), for nearby suggestions, your location, and, if you saved a passport, its issuing country and expiry date (never its number).
             </p>
             <p>
               Anthropic processes this data only to produce responses for you, under its agreement with us, and doesn&apos;t use it to train its models. You can turn Tripseek AI off at any time in Profile &rarr; Settings &rarr; Tripseek AI. While it&apos;s off, nothing is sent to Anthropic, AI features are paused, and booking emails you forward are not read.
@@ -92,9 +97,13 @@ export default function PrivacyPolicy() {
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">5. Gmail (optional)</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">5. Emails Tripseek sends for you</h2>
             <p className="mb-3">
-              You can choose to connect your Gmail account so Tripseek can email businesses on your behalf, such as asking a hotel for a late check-in or a restaurant for a table. Connecting is optional and happens on Google&apos;s own sign-in page.
+              Tripseek can email businesses on your behalf, such as asking a hotel for a late check-in or a restaurant for a table, and send compensation claims to airlines. It only sends after you tap Send on the draft it shows you. By default the email goes from Tripseek&apos;s own address (&ldquo;Your name via Tripseek&rdquo;, guests@tripseekapp.com) through our email provider Resend: it includes your name and the booking details you&apos;d expect, you&apos;re copied on it, and replies go to you and to Tripseek. When a reply reaches Tripseek, it&apos;s shown in full in your chat, and if it didn&apos;t already reach you, it&apos;s forwarded to your email address. To find a business&apos;s email address, our servers may look at that business&apos;s public website; nothing about you is sent to it.
+            </p>
+            <h3 className="font-medium text-black mb-2">Gmail (optional)</h3>
+            <p className="mb-3">
+              You can instead connect your Gmail account so these emails go from your own address. Connecting is optional and happens on Google&apos;s own sign-in page.
             </p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
               <li><strong>What we ask Google for:</strong> permission to send email from your account, and your Gmail address. Tripseek does <strong>not</strong> ask for permission to read your inbox and cannot see your emails.</li>
@@ -117,8 +126,9 @@ export default function PrivacyPolicy() {
               <li><strong>Supabase</strong> (hosted on AWS) &mdash; database, accounts, and server functions</li>
               <li><strong>Anthropic</strong> &mdash; Tripseek AI (see Section 4)</li>
               <li><strong>Google (Gmail)</strong> &mdash; only if you connect Gmail: sends the emails you approve from your account (see Section 5)</li>
-              <li><strong>Duffel</strong> &mdash; searches and books flights; receives your search (places, dates, number of travelers) and, when you book, each traveler&apos;s passport name, date of birth, gender and the contact details, which it passes to the airline</li>
-              <li><strong>Stripe</strong> &mdash; card payments when you book a flight in Tripseek; your card details go straight to Stripe (we never see your full card number), along with the amount</li>
+              <li><strong>Nuit&eacute;e (LiteAPI)</strong> &mdash; searches and books flights and hotels, and handles changes, cancellations and airline updates; receives your search (places, dates, number of travelers) and, when you book, each traveler&apos;s details (see Section 2), which it passes to the airline or hotel. Nuit&eacute;e is the seller of record and takes the payment. If you ask Tripseek to have the flight team change a booking, Nuit&eacute;e&apos;s team receives the request, the booking and your email address</li>
+              <li><strong>Stripe</strong> &mdash; card and Apple Pay payments for bookings, on Nuit&eacute;e&apos;s behalf; your card details go straight to Stripe (we never see your full card number), along with the amount</li>
+              <li><strong>Duffel</strong> &mdash; flights booked in Tripseek before late November 2026; holds those bookings&apos; traveler and contact details</li>
               <li><strong>OAG and AeroDataBox</strong> &mdash; live flight status (delays, gates, cancellations); receive only flight numbers and dates, not who is flying</li>
               <li><strong>adsb.lol</strong> &mdash; a public aircraft-tracking network we ask whether a flight is in the air yet; it receives only the flight&apos;s call sign, nothing about you</li>
               <li><strong>Photon</strong> &mdash; runs Tripseek&apos;s iMessage line, if you text Tripseek; receives your phone number and the messages you and Tripseek send</li>
@@ -129,9 +139,11 @@ export default function PrivacyPolicy() {
               <li><strong>OpenStreetMap services</strong> (OpenStreetMap Foundation map tiles, Photon by Komoot, Overpass API, OSRM, and Nominatim) &mdash; maps, place lookups, and driving times. Your device contacts these directly, so they receive your IP address and the areas or places being looked up</li>
               <li><strong>SerpApi</strong> &mdash; flight searches; receives the airports and dates searched</li>
               <li><strong>Cloudflare</strong> &mdash; receives emails sent to tripseekapp.com addresses, including forwarded booking emails, and passes them on to us (SendGrid did this until early November 2026)</li>
-              <li><strong>Resend</strong> &mdash; sends account emails, such as sign-up confirmation and password reset; receives your email address</li>
+              <li><strong>Resend</strong> &mdash; sends account emails (sign-up confirmation, password reset), booking confirmations, and the emails Tripseek sends for you (Section 5); receives your email address and those emails&apos; recipients and content</li>
               <li><strong>Stay22 and Booking.com</strong> &mdash; when you tap a hotel or activity booking link, you go to Booking.com through Stay22, which records the click for our affiliate commission</li>
               <li><strong>SafetyWing</strong> &mdash; when you tap a travel insurance link, you go to SafetyWing, which records the click for our referral commission</li>
+              <li><strong>eSIM partner (Airalo)</strong> &mdash; when you tap Get an eSIM, you go to our eSIM partner, which records the click for our commission</li>
+              <li><strong>Airlines and businesses you ask Tripseek to contact</strong> &mdash; receive the email you approved, your name, booking details and email address</li>
             </ul>
             <p className="mt-3">
               We share personal data with these providers only as needed for them to provide their service to Tripseek, and we require them to give your data the same or equal protection as described in this Privacy Policy.
@@ -143,6 +155,7 @@ export default function PrivacyPolicy() {
             <p className="mb-3">We do not sell your personal information, and we don&apos;t use it to track you across other companies&apos; apps or websites. We share it only:</p>
             <ul className="list-disc pl-5 space-y-1">
               <li><strong>With service providers</strong> listed in Section 6</li>
+              <li><strong>With businesses and airlines you ask Tripseek to contact:</strong> the email you approved, your name, the booking details in it, and your email address (you&apos;re copied)</li>
               <li><strong>When you share a trip:</strong> people you invite can see and edit it, and anyone with a trip&apos;s share link can view its details</li>
               <li><strong>In group chats:</strong> everyone in a chat sees your name, username, profile photo, messages and votes. If the chat is about a trip, Tripseek may mention that trip&apos;s plans, flights and stays in the chat, but only when everyone in the chat is on that trip. It never shares your passport details, payment details or what you owe in a group chat.</li>
               <li><strong>For legal reasons:</strong> if required by law, court order, or a government authority</li>
@@ -154,7 +167,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-lg font-semibold text-black mb-3">8. Data Storage and Security</h2>
             <p>
-              Your data is stored with Supabase on AWS and is encrypted in transit (TLS) and at rest. Database access rules mean each account can only read its own data. Some data is also stored on your device for offline use. No method of transmission or storage is 100% secure, but we work to protect your information.
+              Your data is stored with Supabase on AWS and is encrypted in transit (TLS) and at rest. Database access rules mean each account can only read its own data. Some data is also stored on your device for offline use. Travel documents (passports) are stored only on your device, in the iPhone Keychain. No method of transmission or storage is 100% secure, but we work to protect your information.
             </p>
           </section>
 

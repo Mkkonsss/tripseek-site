@@ -39,7 +39,8 @@ export default function ConsentClient({ authorizationId }: { authorizationId: st
   useEffect(() => {
     if (!user || !authorizationId) return;
     supabase.auth.oauth.getAuthorizationDetails(authorizationId).then(({ data, error: e }) => {
-      if (e || !data) { setError("This sign-in link has expired. Start again from your assistant."); return; }
+      // Supabase's own reason, so a real problem can be told from an old link
+      if (e || !data) { setError(`Couldn't open this sign-in (${e?.message ?? "no details"}). Start again from your assistant.`); return; }
       if ("authorization_id" in data) setDetails(data as Details);
       else window.location.href = (data as { redirect_url: string }).redirect_url;
     });

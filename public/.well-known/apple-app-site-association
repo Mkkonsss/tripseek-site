@@ -3,11 +3,17 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["9GASA5SJ87.com.tripseek.app"],
+        "appIDs": [
+          "9GASA5SJ87.com.tripseek.app"
+        ],
         "components": [
           {
             "/": "/join/*",
             "comment": "Match all join invite links"
+          },
+          {
+            "/": "/go/*",
+            "comment": "Bookings and trips opened from AI assistants (ChatGPT, Claude) open straight in the app"
           }
         ]
       }

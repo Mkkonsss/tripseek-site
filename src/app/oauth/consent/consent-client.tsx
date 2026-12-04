@@ -73,7 +73,7 @@ export default function ConsentClient({ authorizationId }: { authorizationId: st
   const shell = (children: React.ReactNode) => (
     <main className="min-h-screen bg-white flex flex-col items-center justify-center px-6 py-16">
       <div className="max-w-sm w-full flex flex-col items-center gap-6">
-        <Image src="/sign-up-hero.png" alt="Tripseek" width={72} height={72} />
+        <Image src="/icon.png" alt="Tripseek" width={72} height={72} style={{ borderRadius: 16 }} />
         {children}
       </div>
     </main>

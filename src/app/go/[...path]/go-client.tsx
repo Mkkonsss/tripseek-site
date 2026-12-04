@@ -20,7 +20,7 @@ export default function GoClient({ appLink, what, qr }: { appLink: string; what:
   return (
     <main className="min-h-screen bg-white flex flex-col items-center justify-center px-6 py-16">
       <div className="max-w-sm w-full flex flex-col items-center gap-6 text-center">
-        <Image src="/sign-up-hero.png" alt="Tripseek" width={72} height={72} />
+        <Image src="/icon.png" alt="Tripseek" width={72} height={72} style={{ borderRadius: 16 }} />
         <h1 className="text-2xl font-bold text-black">Open {what} in Tripseek</h1>
         {phone === false ? (
           <>

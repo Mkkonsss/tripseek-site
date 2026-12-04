@@ -10,11 +10,12 @@ export const metadata: Metadata = {
 };
 
 // What each kind of link opens in the app, in plain words
-const WHAT: Record<string, string> = { book: "this booking", trip: "this trip" };
+const WHAT: Record<string, string> = { book: "this booking", trip: "this trip", chat: "your Tripseek chat", bookings: "your bookings" };
 
 /**
  * tripseekapp.com/go/…: hands a link from an AI assistant (ChatGPT, Claude…) to the Tripseek app.
- * /go/book/<id> opens that hotel or flight's booking sheet; /go/trip/<id> opens the trip. On an
+ * /go/book/<id> opens that hotel or flight's booking sheet; /go/trip/<id> opens the trip; /go/chat and
+ * /go/bookings open the Tripseek chat and My Bookings. On an
  * iPhone it opens the app straight away; on a computer it shows a code to scan with the phone.
  */
 export default async function GoPage({ params }: { params: Promise<{ path: string[] }> }) {

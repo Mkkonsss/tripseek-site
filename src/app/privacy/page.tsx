@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Privacy Policy</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: November 30, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: December 5, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -120,7 +120,24 @@ export default function PrivacyPolicy() {
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">6. Service Providers</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">6. Tripseek in ChatGPT and Claude</h2>
+            <p className="mb-3">
+              You can add Tripseek to ChatGPT (by OpenAI) or Claude (by Anthropic) and use it there: finding hotels and flights, planning and changing trips, checking your bookings, and the other things Tripseek does in the app. You connect it yourself, by signing in to Tripseek from ChatGPT or Claude and tapping Allow. You can disconnect it at any time in that assistant&apos;s settings (for example ChatGPT&apos;s Plugins or Claude&apos;s Connectors).
+            </p>
+            <ul className="list-disc pl-5 space-y-2 mb-3">
+              <li><strong>What the assistant sends Tripseek:</strong> only what each request needs, such as a destination and dates for a hotel search, the change you asked for on a trip, or the text of an email you asked Tripseek to write. Tripseek never receives your chat history or the assistant&apos;s memory.</li>
+              <li><strong>What Tripseek sends back:</strong> the results you asked for, which can include your trips, bookings (with confirmation numbers), the travel preferences Tripseek knows, and what Tripseek is working on for you. The assistant shows these to you, and OpenAI or Anthropic handle them under their own privacy policies.</li>
+              <li><strong>What we keep:</strong> which assistant you connected and when it last used Tripseek (so the app can show it as connected), plus the same records as when you use Tripseek in the app: searches you run (kept for a day so you can book them), trips and changes you make, costs you log, and emails or claims you send. Notes about what was done from an assistant also appear in your Tripseek chat.</li>
+              <li><strong>Your OK first:</strong> anything that changes your trip, logs a cost, or sends an email or claim waits for you to tap Confirm or Send. Booking, paying, and changing or cancelling a booking only happen in the Tripseek app.</li>
+              <li><strong>Photos on Tripseek&apos;s cards</strong> load through our server (mcp.tripseekapp.com, run on Cloudflare) because the assistants only show images from the connected service; the photos are passed through and not kept, and nothing about you is sent to the sites they come from.</li>
+            </ul>
+            <p className="mb-3">
+              Using Tripseek in an assistant counts toward your plan&apos;s monthly messages and trip builds, the same as in the app.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-lg font-semibold text-black mb-3">7. Service Providers</h2>
             <p className="mb-3">We use these service providers to run Tripseek:</p>
             <ul className="list-disc pl-5 space-y-1">
               <li><strong>Supabase</strong> (hosted on AWS) &mdash; database, accounts, and server functions</li>
@@ -138,7 +155,8 @@ export default function PrivacyPolicy() {
               <li><strong>Expo</strong> &mdash; app updates, plus crash and performance reports</li>
               <li><strong>OpenStreetMap services</strong> (OpenStreetMap Foundation map tiles, Photon by Komoot, Overpass API, OSRM, and Nominatim) &mdash; maps, place lookups, and driving times. Your device contacts these directly, so they receive your IP address and the areas or places being looked up</li>
               <li><strong>SerpApi</strong> &mdash; flight searches; receives the airports and dates searched</li>
-              <li><strong>Cloudflare</strong> &mdash; receives emails sent to tripseekapp.com addresses, including forwarded booking emails, and passes them on to us (SendGrid did this until early November 2026)</li>
+              <li><strong>OpenAI (ChatGPT) and Anthropic (Claude)</strong> &mdash; only if you add Tripseek to them: they send Tripseek your requests and receive the results (see Section 6)</li>
+              <li><strong>Cloudflare</strong> &mdash; runs mcp.tripseekapp.com, the address ChatGPT and Claude connect to (it passes requests and card photos through, see Section 6), and receives emails sent to tripseekapp.com addresses, including forwarded booking emails, and passes them on to us (SendGrid did this until early November 2026)</li>
               <li><strong>Resend</strong> &mdash; sends account emails (sign-up confirmation, password reset), booking confirmations, and the emails Tripseek sends for you (Section 5); receives your email address and those emails&apos; recipients and content</li>
               <li><strong>Stay22 and Booking.com</strong> &mdash; when you tap a hotel or activity booking link, you go to Booking.com through Stay22, which records the click for our affiliate commission</li>
               <li><strong>SafetyWing</strong> &mdash; when you tap a travel insurance link, you go to SafetyWing, which records the click for our referral commission</li>
@@ -151,7 +169,7 @@ export default function PrivacyPolicy() {
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">7. Sharing</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">8. Sharing</h2>
             <p className="mb-3">We do not sell your personal information, and we don&apos;t use it to track you across other companies&apos; apps or websites. We share it only:</p>
             <ul className="list-disc pl-5 space-y-1">
               <li><strong>With service providers</strong> listed in Section 6</li>
@@ -165,21 +183,21 @@ export default function PrivacyPolicy() {
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">8. Data Storage and Security</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">9. Data Storage and Security</h2>
             <p>
               Your data is stored with Supabase on AWS and is encrypted in transit (TLS) and at rest. Database access rules mean each account can only read its own data. Some data is also stored on your device for offline use. Travel documents (passports) are stored only on your device, in the iPhone Keychain. No method of transmission or storage is 100% secure, but we work to protect your information.
             </p>
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">9. Your Choices and Rights</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">10. Your Choices and Rights</h2>
             <ul className="list-disc pl-5 space-y-1">
               <li><strong>Turn off Tripseek AI</strong> in Profile &rarr; Settings &rarr; Tripseek AI to stop sending data to Anthropic.</li>
               <li><strong>Location, photos, and notifications</strong> can be turned off at any time in your iPhone&apos;s Settings. The app keeps working without them.</li>
               <li><strong>Travel Memory</strong> can be paused or cleared in the app.</li>
               <li><strong>Disconnect Gmail</strong> at any time: Tripseek tab &rarr; + &rarr; Remove next to Gmail.</li>
               <li><strong>Export your data</strong> from Profile &rarr; Settings &rarr; Account &rarr; Export my data.</li>
-              <li><strong>Delete your account</strong> from Profile &rarr; Settings &rarr; Account &rarr; Delete account (see Section 10).</li>
+              <li><strong>Delete your account</strong> from Profile &rarr; Settings &rarr; Account &rarr; Delete account (see Section 11).</li>
             </ul>
             <p className="mt-3">
               Depending on where you live (for example in the EEA, UK, or California), you may also have the right to access, correct, delete, or port your data, and to object to or restrict processing. We don&apos;t sell personal information or share it for cross-context behavioral advertising. To exercise any right, contact <a href="mailto:privacy@tripseekapp.com" className="underline">privacy@tripseekapp.com</a>.
@@ -187,28 +205,28 @@ export default function PrivacyPolicy() {
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">10. Data Retention and Deletion</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">11. Data Retention and Deletion</h2>
             <p>
               We keep your data while your account is active. When you delete your account in the app, we delete your account and its associated data from our database right away, revoke Sign in with Apple if you used it, and revoke Tripseek&apos;s Gmail access if you connected it. Copies in backups are removed within 30 days, except where the law requires us to keep something longer.
             </p>
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">11. Children&apos;s Privacy</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">12. Children&apos;s Privacy</h2>
             <p>
               Tripseek is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has given us personal information, contact us and we will delete it.
             </p>
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">12. Changes to This Policy</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">13. Changes to This Policy</h2>
             <p>
               We may update this Privacy Policy from time to time. We will tell you about significant changes in the app and update the &quot;Last updated&quot; date above.
             </p>
           </section>
 
           <section>
-            <h2 className="text-lg font-semibold text-black mb-3">13. Contact Us</h2>
+            <h2 className="text-lg font-semibold text-black mb-3">14. Contact Us</h2>
             <p>
               If you have questions or concerns about this Privacy Policy, please contact us at:
             </p>

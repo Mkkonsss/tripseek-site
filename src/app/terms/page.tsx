@@ -15,7 +15,7 @@ export default function TermsOfService() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Terms of Service</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: November 24, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: December 10, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -89,7 +89,7 @@ export default function TermsOfService() {
           <section>
             <h2 className="text-lg font-semibold text-black mb-3">7. Third-Party Services and Links</h2>
             <p>
-              Tripseek may display links to third-party services, including hotel and accommodation providers via affiliate partnerships. We do not endorse or guarantee any third-party service and are not responsible for their content, availability, accuracy, or practices. Your interactions with third-party services are governed by their own terms and policies.
+              Tripseek may display links to third-party services, including hotel and accommodation providers via affiliate partnerships. Some of these links and offers (for example eSIMs, travel insurance and bookings) are from partners that pay Tripseek a commission when you buy, at no extra cost to you. We do not endorse or guarantee any third-party service and are not responsible for their content, availability, accuracy, or practices. Your interactions with third-party services are governed by their own terms and policies.
             </p>
           </section>
 

@@ -1,23 +1,47 @@
 import { Metadata } from "next";
-import JoinClient from "./join-client";
+import Image from "next/image";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ code: string }>;
-}): Promise<Metadata> {
-  const { code } = await params;
-  return {
-    title: "Join a trip on Tripseek",
-    description: `You've been invited to plan a trip together on Tripseek. Use code ${code.toUpperCase()} to join.`,
-  };
-}
+import { APP_STORE_URL } from "@/lib/launch";
 
-export default async function JoinPage({
-  params,
-}: {
-  params: Promise<{ code: string }>;
-}) {
-  const { code } = await params;
-  return <JoinClient code={code.toUpperCase()} />;
+const title = "You're invited on a trip";
+const description = "Open the link in Tripseek to see the trip and join.";
+
+// (Never the trip itself: a link's preview can be seen by anyone it's forwarded to)
+export const metadata: Metadata = {
+  title,
+  description,
+  openGraph: { title, description, siteName: "Tripseek", images: ["https://tripseekapp.com/og-image.png"] },
+  twitter: { title, description },
+  robots: { index: false },
+};
+
+// With the app, iPhone opens the link in it and this page is never seen. Without it, straight to the
+// App Store, once: coming back here afterwards shows the button that opens their invite.
+const TO_THE_STORE = `try{if(/iPhone|iPod|iPad/.test(navigator.userAgent)&&!sessionStorage.getItem("store")){sessionStorage.setItem("store","1");location.href=${JSON.stringify(APP_STORE_URL)}}}catch(e){}`;
+
+export default async function JoinPage({ params }: { params: Promise<{ code: string }> }) {
+  const code = decodeURIComponent((await params).code).toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 20);
+  return (
+    <main className="min-h-screen bg-white flex flex-col items-center justify-center px-6 py-16">
+      <script dangerouslySetInnerHTML={{ __html: TO_THE_STORE }} />
+      <div className="max-w-sm w-full flex flex-col items-center text-center">
+        <Image src="/sign-up-hero.png" alt="Tripseek" width={80} height={80} className="mb-8" />
+        <h1 className="text-3xl font-bold text-black tracking-tight">You&apos;re invited on a trip</h1>
+        <p className="mt-3 text-base text-black/60">Get Tripseek on your iPhone, then come back here and open your invite.</p>
+        <a
+          href={APP_STORE_URL}
+          className="mt-8 w-full bg-black text-white py-4 rounded-full text-base font-semibold hover:bg-black/80 transition-colors"
+        >
+          Get Tripseek
+        </a>
+        <a
+          href={`tripseek://join?code=${code}`}
+          className="mt-3 w-full bg-black/5 text-black py-4 rounded-full text-base font-semibold hover:bg-black/10 transition-colors"
+        >
+          Open my invite
+        </a>
+        <p className="mt-6 text-sm text-black/40">Your code is {code}</p>
+      </div>
+    </main>
+  );
 }

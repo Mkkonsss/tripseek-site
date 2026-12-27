@@ -3,17 +3,23 @@ import Image from "next/image";
 
 import { APP_STORE_URL } from "@/lib/launch";
 
-const title = "You're invited on a trip";
-const description = "Open the link in Tripseek to see the trip and join.";
+// A group chat's code starts with CHAT-, a trip's with TRV-
+const isChat = (code: string) => /^CHAT-/i.test(decodeURIComponent(code));
+const titleFor = (code: string) => (isChat(code) ? "You're invited to a group chat" : "You're invited on a trip");
 
-// (Never the trip itself: a link's preview can be seen by anyone it's forwarded to)
-export const metadata: Metadata = {
-  title,
-  description,
-  openGraph: { title, description, siteName: "Tripseek", images: ["https://tripseekapp.com/og-image.png"] },
-  twitter: { title, description },
-  robots: { index: false },
-};
+// (Never the trip or the chat itself: a link's preview can be seen by anyone it's forwarded to)
+export async function generateMetadata({ params }: { params: Promise<{ code: string }> }): Promise<Metadata> {
+  const { code } = await params;
+  const title = titleFor(code);
+  const description = isChat(code) ? "Open the link in Tripseek to join the chat." : "Open the link in Tripseek to see the trip and join.";
+  return {
+    title,
+    description,
+    openGraph: { title, description, siteName: "Tripseek", images: ["https://tripseekapp.com/og-image.png"] },
+    twitter: { title, description },
+    robots: { index: false },
+  };
+}
 
 // With the app, iPhone opens the link in it and this page is never seen. Without it, straight to the
 // App Store, once: coming back here afterwards shows the button that opens their invite.
@@ -26,7 +32,7 @@ export default async function JoinPage({ params }: { params: Promise<{ code: str
       <script dangerouslySetInnerHTML={{ __html: TO_THE_STORE }} />
       <div className="max-w-sm w-full flex flex-col items-center text-center">
         <Image src="/sign-up-hero.png" alt="Tripseek" width={80} height={80} className="mb-8" />
-        <h1 className="text-3xl font-bold text-black tracking-tight">You&apos;re invited on a trip</h1>
+        <h1 className="text-3xl font-bold text-black tracking-tight">{titleFor(code)}</h1>
         <p className="mt-3 text-base text-black/60">Get Tripseek on your iPhone, then come back here and open your invite.</p>
         <a
           href={APP_STORE_URL}

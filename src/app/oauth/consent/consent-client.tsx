@@ -134,7 +134,7 @@ export default function ConsentClient({ authorizationId }: { authorizationId: st
         <button onClick={() => answer(true)} disabled={busy} className="h-12 rounded-full bg-black text-white font-semibold disabled:opacity-50">Allow</button>
         <button onClick={() => answer(false)} disabled={busy} className="h-12 rounded-full text-black/60 font-medium">Cancel</button>
       </div>
-      <button onClick={() => supabase.auth.signOut()} className="text-xs text-black/40 underline">Not you? Sign out</button>
+      <button onClick={() => supabase.auth.signOut({ scope: "local" })} className="text-xs text-black/40 underline">Not you? Sign out</button>
     </>,
   );
 }

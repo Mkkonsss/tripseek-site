@@ -11,9 +11,9 @@ type Details = { client: { name: string }; scope?: string };
 /** What an assistant can do with Tripseek once allowed (the tools on Tripseek's MCP server). */
 const CAN = [
   "See your trips and bookings",
-  "Search hotels and flights for you",
-  "Build trips and save them to your account",
-  "Watch prices and send options to your Tripseek app",
+  "Search hotels and flights, and get one ready for you to pay for",
+  "Build and change your trips",
+  "Pass your requests to Tripseek, like checking in, watching a price or emailing a hotel",
 ];
 
 export default function ConsentClient({ authorizationId }: { authorizationId: string }) {
@@ -128,7 +128,7 @@ export default function ConsentClient({ authorizationId }: { authorizationId: st
         <ul className="flex flex-col gap-2 text-sm text-black/70">
           {CAN.map((c) => <li key={c}>· {c}</li>)}
         </ul>
-        <p className="text-xs text-black/50">It can&apos;t book, pay or change a trip. Those always come to your Tripseek app to approve.</p>
+        <p className="text-xs text-black/50">Tripseek asks you before it sends an email or cancels anything, and only you can pay.</p>
       </div>
       <div className="w-full flex flex-col gap-2">
         <button onClick={() => answer(true)} disabled={busy} className="h-12 rounded-full bg-black text-white font-semibold disabled:opacity-50">Allow</button>

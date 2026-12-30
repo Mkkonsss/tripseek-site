@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Privacy Policy</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: December 5, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: December 29, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -99,7 +99,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-lg font-semibold text-black mb-3">5. Emails Tripseek sends for you</h2>
             <p className="mb-3">
-              Tripseek can email businesses on your behalf, such as asking a hotel for a late check-in or a restaurant for a table, and send compensation claims to airlines. It only sends after you tap Send on the draft it shows you. By default the email goes from Tripseek&apos;s own address (&ldquo;Your name via Tripseek&rdquo;, guests@tripseekapp.com) through our email provider Resend: it includes your name and the booking details you&apos;d expect, you&apos;re copied on it, and replies go to you and to Tripseek. When a reply reaches Tripseek, it&apos;s shown in full in your chat, and if it didn&apos;t already reach you, it&apos;s forwarded to your email address. To find a business&apos;s email address, our servers may look at that business&apos;s public website; nothing about you is sent to it.
+              Tripseek can email businesses on your behalf, such as asking a hotel for a late check-in or a restaurant for a table, and send compensation claims to airlines. It only sends an email you asked for or said yes to, and in the chat it shows you the email first. If a business doesn&apos;t answer, Tripseek tells you and offers a follow-up, which also waits for your yes. The one exception is a request about a flight you booked in Tripseek: we follow that up with our booking partner ourselves until it answers. By default the email goes from Tripseek&apos;s own address (&ldquo;Your name via Tripseek&rdquo;, guests@tripseekapp.com) through our email provider Resend: it includes your name and the booking details you&apos;d expect, you&apos;re copied on it, and replies go to you and to Tripseek. When a reply reaches Tripseek, it&apos;s shown in full in your chat, and if it didn&apos;t already reach you, it&apos;s forwarded to your email address. To find a business&apos;s email address, our servers may look at that business&apos;s public website; nothing about you is sent to it.
             </p>
             <h3 className="font-medium text-black mb-2">Gmail (optional)</h3>
             <p className="mb-3">
@@ -107,7 +107,7 @@ export default function PrivacyPolicy() {
             </p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
               <li><strong>What we ask Google for:</strong> permission to send email from your account, and your Gmail address. Tripseek does <strong>not</strong> ask for permission to read your inbox and cannot see your emails.</li>
-              <li><strong>When we send:</strong> only after you tap Send on a draft Tripseek shows you in the app. Tripseek never sends an email on its own.</li>
+              <li><strong>When we send:</strong> only after Tripseek has shown you the email and you said yes to it in the chat or tapped Send. That includes follow-ups. Tripseek never sends an email from your Gmail on its own.</li>
               <li><strong>What we send and keep:</strong> the email you approved goes from your address to the recipient you saw. We keep the recipient, subject, and message so you can see what was sent and so Tripseek can tell you when they reply. Replies reach you as normal; they are also sent to bookings@tripseekapp.com (set as a reply address), so Tripseek can let you know about them.</li>
               <li><strong>How drafts are written:</strong> Tripseek AI (Anthropic, see Section 4) writes the draft from your conversation. No Gmail data is used to train AI models, by us or by Anthropic.</li>
               <li><strong>Tokens:</strong> the access Google gives us is stored encrypted on our servers, is never shown in the app, and is only used to send the emails you approve.</li>
@@ -128,7 +128,7 @@ export default function PrivacyPolicy() {
               <li><strong>What the assistant sends Tripseek:</strong> only what each request needs, such as a destination and dates for a hotel search, the change you asked for on a trip, or the text of an email you asked Tripseek to write. Tripseek never receives your chat history or the assistant&apos;s memory.</li>
               <li><strong>What Tripseek sends back:</strong> the results you asked for, which can include your trips, bookings (with confirmation numbers), the travel preferences Tripseek knows, and what Tripseek is working on for you. The assistant shows these to you, and OpenAI or Anthropic handle them under their own privacy policies.</li>
               <li><strong>What we keep:</strong> which assistant you connected and when it last used Tripseek (so the app can show it as connected), plus the same records as when you use Tripseek in the app: searches you run (kept for a day so you can book them), trips and changes you make, costs you log, and emails or claims you send. Notes about what was done from an assistant also appear in your Tripseek chat.</li>
-              <li><strong>Your OK first:</strong> anything that changes your trip, logs a cost, or sends an email or claim waits for you to tap Confirm or Send. Booking, paying, and changing or cancelling a booking only happen in the Tripseek app.</li>
+              <li><strong>Your OK first:</strong> anything that changes your trip, logs a cost, or sends an email or claim waits for your yes, given in that conversation or with a tap. You always pay yourself, on Tripseek&apos;s secure payment page or in the Tripseek app, never in the chat. Cancelling a booking, or changing one that costs money, always waits for your own yes too.</li>
               <li><strong>Photos on Tripseek&apos;s cards</strong> load through our server (mcp.tripseekapp.com, run on Cloudflare) because the assistants only show images from the connected service; the photos are passed through and not kept, and nothing about you is sent to the sites they come from.</li>
             </ul>
             <p className="mb-3">
@@ -156,7 +156,7 @@ export default function PrivacyPolicy() {
               <li><strong>OpenStreetMap services</strong> (OpenStreetMap Foundation map tiles, Photon by Komoot, Overpass API, OSRM, and Nominatim) &mdash; maps, place lookups, and driving times. Your device contacts these directly, so they receive your IP address and the areas or places being looked up</li>
               <li><strong>SerpApi</strong> &mdash; flight searches; receives the airports and dates searched</li>
               <li><strong>OpenAI (ChatGPT) and Anthropic (Claude)</strong> &mdash; only if you add Tripseek to them: they send Tripseek your requests and receive the results (see Section 6)</li>
-              <li><strong>Cloudflare</strong> &mdash; runs mcp.tripseekapp.com, the address ChatGPT and Claude connect to (it passes requests and card photos through, see Section 6), and receives emails sent to tripseekapp.com addresses, including forwarded booking emails, and passes them on to us (SendGrid did this until early November 2026)</li>
+              <li><strong>Cloudflare</strong> &mdash; runs mcp.tripseekapp.com, the address ChatGPT and Claude connect to (it passes sign-ins, requests and card photos through, see Section 6), and receives emails sent to tripseekapp.com addresses, including forwarded booking emails, and passes them on to us (SendGrid did this until early November 2026)</li>
               <li><strong>Resend</strong> &mdash; sends account emails (sign-up confirmation, password reset), booking confirmations, and the emails Tripseek sends for you (Section 5); receives your email address and those emails&apos; recipients and content</li>
               <li><strong>Stay22 and Booking.com</strong> &mdash; when you tap a hotel or activity booking link, you go to Booking.com through Stay22, which records the click for our affiliate commission</li>
               <li><strong>SafetyWing</strong> &mdash; when you tap a travel insurance link, you go to SafetyWing, which records the click for our referral commission</li>

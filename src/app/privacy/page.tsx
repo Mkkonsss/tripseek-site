@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
       <article className="max-w-2xl mx-auto px-6 py-16 w-full">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Privacy Policy</h1>
-        <p className="text-sm text-black/40 mb-12">Last updated: December 29, 2026</p>
+        <p className="text-sm text-black/40 mb-12">Last updated: December 30, 2026</p>
 
         <div className="prose prose-sm max-w-none space-y-10 text-black/80 leading-relaxed">
 
@@ -99,7 +99,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-lg font-semibold text-black mb-3">5. Emails Tripseek sends for you</h2>
             <p className="mb-3">
-              Tripseek can email businesses on your behalf, such as asking a hotel for a late check-in or a restaurant for a table, and send compensation claims to airlines. It only sends an email you asked for or said yes to, and in the chat it shows you the email first. If a business doesn&apos;t answer, Tripseek tells you and offers a follow-up, which also waits for your yes. The one exception is a request about a flight you booked in Tripseek: we follow that up with our booking partner ourselves until it answers. By default the email goes from Tripseek&apos;s own address (&ldquo;Your name via Tripseek&rdquo;, guests@tripseekapp.com) through our email provider Resend: it includes your name and the booking details you&apos;d expect, you&apos;re copied on it, and replies go to you and to Tripseek. When a reply reaches Tripseek, it&apos;s shown in full in your chat, and if it didn&apos;t already reach you, it&apos;s forwarded to your email address. To find a business&apos;s email address, our servers may look at that business&apos;s public website; nothing about you is sent to it.
+              Tripseek can email businesses on your behalf, such as asking a hotel for a late check-in or a restaurant for a table, and send compensation claims to airlines. It only sends an email you asked for or said yes to, and in the chat it shows you the email first. If a business doesn&apos;t answer, Tripseek tells you and offers a follow-up, which also waits for your yes. The one exception is a request about a flight you booked in Tripseek: we follow that up with our booking partner ourselves until it answers. By default the email is sent in your name from a Tripseek address (guests@tripseekapp.com, or bookings@tripseekapp.com for claims) through our email provider Resend: it includes your name and the booking details you&apos;d expect, you&apos;re copied on it, and replies go to you and to Tripseek. When a reply reaches Tripseek, it&apos;s shown in full in your chat, and if it didn&apos;t already reach you, it&apos;s forwarded to your email address. To find a business&apos;s email address, our servers may look at that business&apos;s public website; nothing about you is sent to it.
             </p>
             <h3 className="font-medium text-black mb-2">Gmail (optional)</h3>
             <p className="mb-3">
